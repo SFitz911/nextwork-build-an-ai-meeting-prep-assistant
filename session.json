@@ -1,0 +1,31 @@
+{
+ "title": "Prep notes for tomorrow's meetings (local stand-in)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "instructions": "You prepare one-page meeting briefs for Lena Hart, a product manager at a small travel app. Each brief: purpose, who is coming, what happened last time, open questions, and what Lena wants out of it. Mark anything you guessed with (guess)."
+  },
+  {
+   "heading": "Tomorrow's calendar"
+  },
+  {
+   "say": "Tomorrow: 10:00 design review with Omar and Jess (new booking screen). 14:00 call with Seabird Hotels about their API rate limits. Last week's email from Seabird: 'We may cap you at 50 requests a minute from July.' Omar's last message: 'Mockups v3 are in the shared folder.'"
+  },
+  {
+   "say": "Write a brief for each meeting."
+  },
+  {
+   "heading": "Tightening it"
+  },
+  {
+   "say": "For the Seabird call, list three questions to ask and the number I should push back with if they insist on the cap. We currently peak at 80 requests a minute."
+  },
+  {
+   "heading": "Making it a habit"
+  },
+  {
+   "say": "Give me a short checklist I can run every weekday at 7:30 to produce these briefs from my calendar and inbox."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}
